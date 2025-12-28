@@ -1,0 +1,416 @@
+/* ========== PREMIUM FONT FAMILY ========== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=Crimson+Text:wght@400;600&display=swap');
+
+/* ========== HERO SECTION (CLEAN PROFESSIONAL) ========== */
+.hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+  padding: 3.5rem 0 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle Decorative Elements */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(63, 169, 245, 0.04) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -150px;
+  left: -150px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(31, 78, 121, 0.03) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-bottom: 3rem;
+}
+
+/* ========== HERO TEXT (Centered Professional) ========== */
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, rgba(63, 169, 245, 0.08), rgba(31, 78, 121, 0.08));
+  color: var(--primary-blue);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  padding: 0.5rem 1.125rem;
+  border-radius: 50px;
+  border: 1.5px solid rgba(63, 169, 245, 0.2);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.hero-badge:hover {
+  background: linear-gradient(135deg, rgba(63, 169, 245, 0.12), rgba(31, 78, 121, 0.12));
+  border-color: rgba(63, 169, 245, 0.35);
+  transform: translateY(-2px);
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+  max-width: 800px;
+  margin: 0.5rem 0;
+}
+
+.hero-description {
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  max-width: 720px;
+  font-weight: 400;
+}
+
+/* ========== WHY CHOOSE US SECTION ========== */
+.why-choose-us {
+  margin-top: 2rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(63, 169, 245, 0.12);
+  position: relative;
+  z-index: 1;
+}
+
+.section-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: -0.4px;
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+/* Elegant underline accent */
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -0.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-blue), var(--dark-blue));
+  border-radius: 3px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.feature-card {
+  background: var(--white);
+  border: 1px solid rgba(31, 78, 121, 0.08);
+  border-radius: 16px;
+  padding: 1.75rem 1.5rem;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.875rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle hover gradient */
+.feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(63, 169, 245, 0.03), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.feature-card:hover::before {
+  opacity: 1;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(63, 169, 245, 0.12);
+  border-color: rgba(63, 169, 245, 0.25);
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, rgba(63, 169, 245, 0.1), rgba(31, 78, 121, 0.08));
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-blue);
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.feature-card:hover .feature-icon {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  color: var(--white);
+  transform: scale(1.08);
+}
+
+.feature-title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--dark-blue);
+  font-family: 'Crimson Text', serif;
+  line-height: 1.3;
+  position: relative;
+  z-index: 1;
+}
+
+.feature-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}
+
+/* ========== TRUST BANNER (Elegant Minimal) ========== */
+.trust-banner {
+  margin-top: 3rem;
+  background: linear-gradient(135deg, rgba(63, 169, 245, 0.04), rgba(31, 78, 121, 0.04));
+  border: 1.5px solid rgba(63, 169, 245, 0.15);
+  border-radius: 16px;
+  padding: 2rem 1.75rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.trust-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(63, 169, 245, 0.03), transparent);
+  transition: left 0.6s ease;
+}
+
+.trust-banner:hover::before {
+  left: 50%;
+}
+
+.trust-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+  font-family: 'Crimson Text', serif;
+  max-width: 680px;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+
+/* ========== RESPONSIVE (MOBILE - 375px+) ========== */
+@media (min-width: 375px) {
+  .hero-title {
+    font-size: 2.125rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+}
+
+/* ========== RESPONSIVE (TABLET - 576px+) ========== */
+@media (min-width: 576px) {
+  .hero {
+    padding: 4rem 0 4.5rem;
+  }
+
+  .hero-content {
+    padding-bottom: 3.5rem;
+  }
+
+  .hero-badge {
+    font-size: 0.75rem;
+    padding: 0.5625rem 1.25rem;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-description {
+    font-size: 1.0625rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .feature-card {
+    padding: 2rem 1.75rem;
+  }
+
+  .trust-text {
+    font-size: 1.0625rem;
+  }
+}
+
+/* ========== RESPONSIVE (TABLET - 768px+) ========== */
+@media (min-width: 768px) {
+  .hero {
+    padding: 5rem 0;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-description {
+    font-size: 1.125rem;
+  }
+
+  .section-title {
+    font-size: 2.25rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .features-grid {
+    gap: 1.75rem;
+  }
+
+  .feature-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 1.625rem;
+  }
+
+  .feature-title {
+    font-size: 1.125rem;
+  }
+
+  .feature-description {
+    font-size: 0.9375rem;
+  }
+}
+
+/* ========== RESPONSIVE (DESKTOP - 992px+) ========== */
+@media (min-width: 992px) {
+  .hero {
+    padding: 6rem 0;
+  }
+
+  .hero-content {
+    padding-bottom: 4rem;
+  }
+
+  .hero-title {
+    font-size: 3.25rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .feature-card {
+    padding: 2.25rem 1.75rem;
+  }
+
+  .why-choose-us {
+    padding-top: 3rem;
+  }
+
+  .trust-banner {
+    padding: 2.5rem 3rem;
+  }
+}
+
+/* ========== RESPONSIVE (LARGE DESKTOP - 1200px+) ========== */
+@media (min-width: 1200px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+
+  .hero-description {
+    font-size: 1.1875rem;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+  }
+
+  .features-grid {
+    gap: 2rem;
+  }
+
+  .feature-card {
+    padding: 2.5rem 2rem;
+  }
+}
+
+/* ========== RESPONSIVE (EXTRA LARGE - 1400px+) ========== */
+@media (min-width: 1400px) {
+  .hero-title {
+    font-size: 3.75rem;
+  }
+
+  .features-grid {
+    gap: 2.25rem;
+  }
+}

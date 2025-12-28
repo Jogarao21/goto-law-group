@@ -1,0 +1,412 @@
+/* ========== PREMIUM FONTS ========== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Crimson+Text:wght@400;600;700&display=swap');
+
+/* ========== ABOUT SECTION ========== */
+.about {
+  position: relative;
+  padding: 4rem 0 5rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 50%, #ffffff 100%);
+  overflow: hidden;
+}
+
+/* ========== SECTION HEADER (No Badge) ========== */
+.about-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.about-main-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.8px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 1.5rem;
+}
+
+.about-main-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-blue), var(--dark-blue));
+  border-radius: 4px;
+}
+
+/* ========== MISSION BLOCK ========== */
+.mission-block {
+  max-width: 900px;
+  margin: 0 auto 5rem;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.mission-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--primary-blue);
+}
+
+.mission-quote {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+  font-style: italic;
+}
+
+.mission-detail {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+/* ========== FIRM SECTION (Large Number + Content) ========== */
+.firm-section {
+  max-width: 1000px;
+  margin: 0 auto 5rem;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+}
+
+.firm-number {
+  font-size: 8rem;
+  font-weight: 900;
+  font-family: 'Playfair Display', serif;
+  color: transparent;
+  background: linear-gradient(135deg, rgba(63, 169, 245, 0.08), rgba(31, 78, 121, 0.08));
+  -webkit-background-clip: text;
+  background-clip: text;
+  line-height: 1;
+  user-select: none;
+}
+
+.firm-content {
+  position: relative;
+}
+
+.firm-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+.title-underline {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-blue), var(--dark-blue));
+  margin-bottom: 1.5rem;
+  border-radius: 4px;
+}
+
+.firm-text {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+/* ========== ATTORNEY SECTION (Image Left, Content Right) ========== */
+.attorney-section {
+  max-width: 1200px;
+  margin: 0 auto 5rem;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+/* Attorney Image */
+.attorney-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(63, 169, 245, 0.2);
+}
+
+.attorney-photo {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.attorney-image-wrapper:hover .attorney-photo {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 30%;
+  background: linear-gradient(to top, rgba(31, 78, 121, 0.6), transparent);
+  pointer-events: none;
+}
+
+/* Attorney Content */
+.attorney-content {
+  position: relative;
+}
+
+.attorney-number {
+  font-size: 8rem;
+  font-weight: 900;
+  font-family: 'Playfair Display', serif;
+  color: transparent;
+  background: linear-gradient(135deg, rgba(63, 169, 245, 0.08), rgba(31, 78, 121, 0.08));
+  -webkit-background-clip: text;
+  background-clip: text;
+  line-height: 1;
+  user-select: none;
+  margin-bottom: -2rem;
+}
+
+.attorney-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+.attorney-text {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+/* ========== VALUES SECTION (Timeline) ========== */
+.values-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.values-heading {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  margin-bottom: 3.5rem;
+  letter-spacing: -0.5px;
+}
+
+.values-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Timeline connector line */
+.values-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 30px;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--primary-blue), var(--dark-blue));
+  opacity: 0.2;
+}
+
+.value-node {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  padding-left: 1rem;
+  transition: all 0.3s ease;
+}
+
+.value-node:hover {
+  transform: translateX(10px);
+}
+
+/* Node Icon Circle */
+.node-icon {
+  position: relative;
+  z-index: 2;
+  width: 60px;
+  height: 60px;
+  min-width: 60px;
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--white);
+  box-shadow: 0 4px 20px rgba(63, 169, 245, 0.3);
+  transition: all 0.4s ease;
+}
+
+.value-node:hover .node-icon {
+  transform: scale(1.15) rotate(10deg);
+  box-shadow: 0 8px 30px rgba(63, 169, 245, 0.5);
+}
+
+/* Node Connector Dot */
+.node-connector {
+  position: absolute;
+  top: 22px;
+  left: 30px;
+  width: 20px;
+  height: 20px;
+  background: var(--white);
+  border: 3px solid var(--primary-blue);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* Node Content */
+.node-content {
+  flex: 1;
+  padding-top: 0.5rem;
+}
+
+.node-title {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--dark-blue);
+  font-family: 'Crimson Text', serif;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.2px;
+}
+
+.node-desc {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+}
+
+/* ========== RESPONSIVE (768px+) ========== */
+@media (min-width: 768px) {
+  .about {
+    padding: 5rem 0 6rem;
+  }
+
+  .about-main-title {
+    font-size: 3.25rem;
+  }
+
+  .mission-quote {
+    font-size: 2.25rem;
+  }
+
+  .mission-detail {
+    font-size: 1.125rem;
+  }
+
+  .firm-section {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 3rem;
+  }
+
+  .firm-number {
+    flex-shrink: 0;
+  }
+
+  .attorney-section {
+    grid-template-columns: 450px 1fr;
+    gap: 4rem;
+  }
+
+  .attorney-image-wrapper {
+    margin: 0;
+  }
+
+  .values-timeline {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .value-node {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 0 0 calc(50% - 1rem);
+    padding-left: 0;
+  }
+
+  .values-timeline::before {
+    display: none;
+  }
+
+  .node-connector {
+    display: none;
+  }
+
+  .node-content {
+    padding-top: 0;
+  }
+}
+
+/* ========== RESPONSIVE (992px+) ========== */
+@media (min-width: 992px) {
+  .value-node {
+    flex: 0 0 calc(25% - 1.5rem);
+  }
+
+  .values-timeline {
+    gap: 2rem;
+  }
+}
+
+/* ========== RESPONSIVE (1200px+) ========== */
+@media (min-width: 1200px) {
+  .about-main-title {
+    font-size: 3.5rem;
+  }
+
+  .mission-quote {
+    font-size: 2.5rem;
+  }
+
+  .values-heading {
+    font-size: 2.5rem;
+  }
+
+  .attorney-section {
+    grid-template-columns: 500px 1fr;
+    gap: 5rem;
+  }
+}

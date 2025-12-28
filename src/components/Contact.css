@@ -1,0 +1,263 @@
+/* ========== PREMIUM FONTS ========== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ========== CONTACT SECTION ========== */
+.contact {
+  position: relative;
+  padding: 5rem 0 6rem;
+  background: #f8f9fa;
+  overflow: hidden;
+}
+
+/* ========== SECTION HEADER ========== */
+.contact-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 4rem;
+}
+
+.header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1.25rem;
+  padding: 0.625rem 1.5rem;
+  background: var(--white);
+  border-radius: 50px;
+  border: 1.5px solid rgba(63, 169, 245, 0.2);
+  box-shadow: 0 2px 8px rgba(63, 169, 245, 0.08);
+}
+
+.header-badge::before,
+.header-badge::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: var(--primary-blue);
+  border-radius: 50%;
+}
+
+.contact-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--dark-blue);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 1.25rem;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+.title-highlight {
+  color: var(--primary-blue);
+}
+
+.contact-subtitle {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+/* ========== CONTACT CARDS GRID ========== */
+.contact-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(63, 169, 245, 0.08);
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(63, 169, 245, 0.1);
+}
+
+.contact-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-blue), var(--dark-blue));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.contact-card:hover::before {
+  transform: scaleX(1);
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(63, 169, 245, 0.2);
+  border-color: rgba(63, 169, 245, 0.3);
+}
+
+/* Card Icon */
+.card-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(135deg, var(--dark-blue), var(--primary-blue));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  font-size: 1.75rem;
+  color: var(--white);
+  box-shadow: 0 8px 24px rgba(63, 169, 245, 0.25);
+  transition: all 0.35s ease;
+}
+
+.contact-card:hover .card-icon {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  transform: scale(1.1) rotate(10deg);
+  box-shadow: 0 12px 32px rgba(63, 169, 245, 0.4);
+}
+
+/* Card Label */
+.card-label {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.75rem;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-blue);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.5px;
+  transition: color 0.3s ease;
+}
+
+.contact-card:hover .card-title {
+  color: var(--dark-blue);
+}
+
+/* Card Content */
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card-text {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+
+.card-link {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  position: relative;
+}
+
+.card-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-blue);
+  transition: width 0.3s ease;
+}
+
+.card-link:hover::after {
+  width: 100%;
+}
+
+.card-link:hover {
+  color: var(--dark-blue);
+}
+
+/* ========== RESPONSIVE (576px+) ========== */
+@media (min-width: 576px) {
+  .contact-title {
+    font-size: 3.25rem;
+  }
+
+  .contact-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========== RESPONSIVE (768px+) ========== */
+@media (min-width: 768px) {
+  .contact-title {
+    font-size: 3.5rem;
+  }
+
+  .contact-subtitle {
+    font-size: 1.125rem;
+  }
+
+  .card-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 2rem;
+  }
+
+  .card-title {
+    font-size: 1.625rem;
+  }
+
+  .card-text,
+  .card-link {
+    font-size: 1rem;
+  }
+}
+
+/* ========== RESPONSIVE (992px+) ========== */
+@media (min-width: 992px) {
+  .contact-cards {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .contact-card {
+    padding: 2.75rem 1.75rem;
+  }
+}
+
+/* ========== RESPONSIVE (1200px+) ========== */
+@media (min-width: 1200px) {
+  .contact-title {
+    font-size: 3.75rem;
+  }
+
+  .contact-cards {
+    gap: 2.5rem;
+  }
+}
